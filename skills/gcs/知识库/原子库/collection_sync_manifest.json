@@ -18725,6 +18725,21 @@
       "source_path": "youtube_transcript/❶ 视频转录05 节目访谈与动态/261117 赚到100万就停下？你依然很穷.md",
       "sha256": "ad42b2f83d7cef8475c2ca2191c5973466e8a17d96e9b92344af224b36115cc3",
       "atoms": 7
+    },
+    "https://www.youtube.com/watch?v=ordRyNClbjE": {
+      "source_path": "youtube_transcript/❶ 视频转录01 销售与商业/261126 有人愿意为你的商业点子买单吗？.md",
+      "sha256": "de1f9ff13a230ce8d29e837b940d8865ee05070621dc51bb41403f6996e3beea",
+      "atoms": 9
+    },
+    "https://www.youtube.com/watch?v=u401nkb3Fec": {
+      "source_path": "youtube_transcript/❶ 视频转录05 节目访谈与动态/261201 为什么 Grant Cardone 拒绝分散投资.md",
+      "sha256": "51cc81a9ec7d68fc4e4e8f0cf588462fd4d4f5b03597451eda5e4d48e493edc7",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=XZdSaezuPPI": {
+      "source_path": "youtube_transcript/❶ 视频转录05 节目访谈与动态/261203 一笔 1.57 亿美元的公寓交易，为什么要加比特币？.md",
+      "sha256": "3037b500bfa6b75f744f309d123187e0993e203a8af7d72070fd9071c90422aa",
+      "atoms": 5
     }
   }
 }
