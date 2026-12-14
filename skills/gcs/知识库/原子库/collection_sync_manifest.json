@@ -18740,6 +18740,16 @@
       "source_path": "youtube_transcript/❶ 视频转录05 节目访谈与动态/261203 一笔 1.57 亿美元的公寓交易，为什么要加比特币？.md",
       "sha256": "3037b500bfa6b75f744f309d123187e0993e203a8af7d72070fd9071c90422aa",
       "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=WwAwi8nWgrQ": {
+      "source_path": "youtube_transcript/❶ 视频转录05 节目访谈与动态/11 其他访谈与动态/261208 如果只剩最后100万美元，格兰特·卡多恩会怎么花？.md",
+      "sha256": "30b99d943fa9f89736fa4da2a448b5f93dce7bf84f039a0a31e0d4132a3bd03f",
+      "atoms": 5
+    },
+    "https://www.youtube.com/watch?v=XF4BCy2XD_M": {
+      "source_path": "youtube_transcript/❶ 视频转录05 节目访谈与动态/11 其他访谈与动态/261211 她找格兰特·卡多内要3.5万美元，他却不信这笔账。.md",
+      "sha256": "81b697bc6a263b49a161304e1ff9a43467f9487595088d9baa9d3c04b92dd54c",
+      "atoms": 6
     }
   }
 }
